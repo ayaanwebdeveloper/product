@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.box{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20vh;
+    /* background-color: red; */
+}
+.main{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    height: 80vh;
+    gap: 20px;
+    margin-top: 60px;
+}
+.card{
+    width: 400px;
+    height: auto;
+    border: 6px solid #dadada;
+    padding: 10px;
+    /* background-color: blue; */
+
+}
+.cate{
+    color: grey;
+}
+.star{
+    color: gold;
+}
+.cardImg{
+    border-radius: 20px;
+    width: 100%;
+    height: 350px;
+    /* background-color: yellow; */
+}
